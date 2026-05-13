@@ -1,0 +1,55 @@
+@import url(./root.css);
+
+@font-face {
+    font-family: PoppinsBlack;
+    src: url(../../assets/fonts/PoppinsBlack.ttf);
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: PoppinsBold;
+    src: url(../../assets/fonts/PoppinsBold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: PoppinsExtraBold;
+    src: url(../../assets/fonts/PoppinsExtraBold.ttf);
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: PoppinsExtraLight;
+    src: url(../../assets/fonts/PoppinsExtraLight.ttf);
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: PoppinsLight;
+    src: url(../../assets/fonts/PoppinsLight.ttf);
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: PoppinsMedium;
+    src: url(../../assets/fonts/PoppinsMedium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: PoppinsRegular;
+    src: url(../../assets/fonts/PoppinsRegular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: PoppinsSemiBold;
+    src: url(../../assets/fonts/PoppinsSemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: PoppinsThin;
+    src: url(../../assets/fonts/PoppinsThin.ttf);
+    font-weight: 100;
+}
